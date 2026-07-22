@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Yamuna 👋
 
-<!--
-**yamunasivasubramani/yamunasivasubramani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with hands-on experience in SQL, Python, PostgreSQL, 
+and Power BI. I build end-to-end analytics solutions — from data cleaning 
+to dashboards to predictive models  and I'm currently expanding into 
+data engineering and experimentation.
 
-Here are some ideas to get you started:
+## 🔭 Currently
+- Building a SQL + ETL pipeline with AWS and star-schema data warehousing
+- Learning A/B testing and hypothesis-driven experimentation
+- Exploring a RAG-based text-to-SQL analytics assistant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+**Languages:** Python, SQL, R  
+**Database:** PostgreSQL  
+**Analytics:** Data Cleaning, EDA, KPI Reporting, Business Intelligence, Statistics 
+**Visualization:** Power BI, DAX, Power Query, Advanced Excel  
+**Machine Learning:** Random Forest, XGBoost, Regression, Classification  
+**Libraries:** Pandas, NumPy, Matplotlib, Plotly, Scikit-learn
+
+## 📊 Featured Projects
+
+### [Indian E-Commerce Customer Experience Analytics Dashboard](repo-link)
+End-to-end BI solution integrating PostgreSQL, SQL, Python, and Power BI — 
+5 interactive dashboards with KPI cards, DAX measures, and Power Query, 
+delivering insights on customer behavior, satisfaction, and purchasing trends.
+
+### [Software Defect Prediction Model](repo-link)
+Predictive ML model using Random Forest and XGBoost to forecast software 
+defects. Includes full EDA, feature evaluation and model assessment pipeline.
+
+## 💼 Experience
+**Data Analyst Intern**, Kuya Technologies (Amber Group) — Jan–Feb 2026  
+Cleaned and validated datasets using SQL/Python; built interactive Power BI 
+dashboards enabling executive decision-making.
+
+## 📫 Reach me
+- LinkedIn: [www.linkedin.com/in/syamuna](https://www.linkedin.com/in/syamuna)
+- Email: yamunasivasubramani@gmail.com
