@@ -3,9 +3,9 @@
 Aspiring Data Analyst with hands-on experience across SQL, Python, PostgreSQL, cloud data warehousing, and Power BI. I build end-to-end analytics solutions — from raw data cleaning to cloud pipelines, dashboards, and predictive models — and I'm currently expanding into experimentation (A/B testing) and applied GenAI for analytics.
 
 ## 🔭 Currently
-• Building an A/B testing project — hypothesis testing, statistical significance, and business recommendations
-• Exploring a RAG-based text-to-SQL analytics assistant, with a focus on evaluation rigor over demo polish
-• Deepening my cloud and data warehousing skills across AWS and PostgreSQL-based platforms
+* • Building an A/B testing project — hypothesis testing, statistical significance, and business recommendations
+* • Exploring a RAG-based text-to-SQL analytics assistant, with a focus on evaluation rigor over demo polish
+* • Deepening my cloud and data warehousing skills across AWS and PostgreSQL-based platforms
 
 ## 🛠️ Skills
 • Languages: Python, SQL, R
