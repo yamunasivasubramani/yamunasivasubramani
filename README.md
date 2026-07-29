@@ -26,7 +26,7 @@ End-to-end BI solution integrating PostgreSQL, SQL, Python, and Power BI —
 5 interactive dashboards with KPI cards, DAX measures, and Power Query, 
 delivering insights on customer behavior, satisfaction, and purchasing trends.
 
-### [Software Defect Prediction Model](repo-link)
+### [Software Defect analysis and their impact on product quality](repo-link)
 Predictive ML model using Random Forest and XGBoost to forecast software 
 defects. Includes full EDA, feature evaluation and model assessment pipeline.
 
