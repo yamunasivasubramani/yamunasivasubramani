@@ -4,8 +4,8 @@ Aspiring Data Analyst with hands-on experience across SQL, Python, PostgreSQL, c
 
 🔭 Currently
 
--Building an A/B testing project — hypothesis testing, statistical significance, and business recommendations
--Exploring a RAG-based text-to-SQL analytics assistant, with a focus on evaluation rigor over demo polish
+-- Building an A/B testing project — hypothesis testing, statistical significance, and business recommendations
+-- Exploring a RAG-based text-to-SQL analytics assistant, with a focus on evaluation rigor over demo polish
 -Deepening my cloud and data warehousing skills across AWS and PostgreSQL-based platforms
 
 🛠️ Skills
