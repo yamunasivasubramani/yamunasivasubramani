@@ -36,5 +36,5 @@ Predictive ML model using Random Forest and XGBoost to forecast software defects
 * This experience sharpened my ability to diagnose real-world data problems end-to-end — from a broken query or malformed dataset to a clear, defensible business insight.
  
 ## 📫 Reach me
-- LinkedIn: [www.linkedin.com/in/syamuna]
+- LinkedIn:[www.linkedin.com/in/syamuna](https://www.linkedin.com/in/syamuna)
 - Email: yamunasivasubramani@gmail.com
