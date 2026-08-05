@@ -34,6 +34,17 @@ Predictive ML model using Random Forest and XGBoost to forecast software defects
 * Cleaned, validated, and transformed messy datasets using SQL and Python, and built interactive Power BI dashboards that supported executive-level decision-making.Built and evaluated a predictive ML model (Random Forest, XGBoost) to forecast software defects, including feature engineering and performance benchmarking under class imbalance. 
 * Worked with APIs to pull and integrate external data into analysis workflows, and regularly troubleshot data inconsistencies, pipeline errors, and reporting mismatches under mentor guidance.
 * This experience sharpened my ability to diagnose real-world data problems end-to-end — from a broken query or malformed dataset to a clear, defensible business insight.
+
+## 🏆 Certifications & Professional Learning
+
+- 📊 **Data Analytics Internship** — NoviTech R&D Private Limited  
+  One-month online internship covering Excel, SQL, Python, Power BI, Tableau, Statistics, Data Analysis, and Dashboard Development.
+
+- 🤖 **Machine Learning Internship** — NoviTech R&D Private Limited  
+  One-month online internship covering Regression, Classification, Clustering, NLP, CNN, and Deep Learning fundamentals.
+
+- 📈 **Advanced Excel with AI Workshop**  
+  One-day live workshop covering Advanced Excel, AI-assisted data analysis, spreadsheet productivity, and reporting.
  
 ## 📫 Reach me
 - LinkedIn:[www.linkedin.com/in/syamuna](https://www.linkedin.com/in/syamuna)
