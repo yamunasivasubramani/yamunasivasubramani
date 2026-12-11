@@ -30,10 +30,15 @@ Predictive ML model using Random Forest and XGBoost to forecast software defects
 ## 💼 Experience
 
 ### Data Analyst Intern, Kuya Technologies (Amber Group) — Jan–Feb 2026
-* Worked embedded within a Data Analyst team on real production data, gaining hands-on exposure to how analytics functions inside an actual company rather than in isolated practice projects.
-* Cleaned, validated, and transformed messy datasets using SQL and Python, and built interactive Power BI dashboards that supported executive-level decision-making.Built and evaluated a predictive ML model (Random Forest, XGBoost) to forecast software defects, including feature engineering and performance benchmarking under class imbalance. 
-* Worked with APIs to pull and integrate external data into analysis workflows, and regularly troubleshot data inconsistencies, pipeline errors, and reporting mismatches under mentor guidance.
-* This experience sharpened my ability to diagnose real-world data problems end-to-end — from a broken query or malformed dataset to a clear, defensible business insight.
+ 
+* Gained hands-on experience in data analytics workflows, working with SQL, PostgreSQL, Python, and Power BI.
+* Performed data cleaning, validation, and transformation to prepare datasets for analysis and reporting.
+* Used SQL and Python to explore datasets, identify data inconsistencies, and support analytical tasks.
+* Developed interactive Power BI dashboards to present key metrics and analytical findings.
+* Gained practical exposure to machine learning techniques, including Random Forest and XGBoost, for software defect prediction.
+* Worked with data preprocessing, feature evaluation, and model performance assessment, using F1-score to evaluate predictions on imbalanced data.
+* Strengthened practical understanding of how data analytics, visualization, and predictive modelling contribute to business and product-related decision-making.
+
 
 ## 🏆 Certifications & Professional Learning
 
